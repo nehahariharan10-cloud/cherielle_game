@@ -1,0 +1,1 @@
+visible = (global.time_of_day == 1);

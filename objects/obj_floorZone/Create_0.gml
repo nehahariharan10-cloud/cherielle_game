@@ -1,0 +1,1 @@
+floor_y = 320; // default, will be overridden per instance

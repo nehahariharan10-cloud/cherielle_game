@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"get_lecture_line",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"get_lecture_line",
+  "parent":{
+    "name":"cherielle_game",
+    "path":"cherielle_game.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

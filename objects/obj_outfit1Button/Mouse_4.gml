@@ -1,0 +1,1 @@
+global.outfit = 1;
