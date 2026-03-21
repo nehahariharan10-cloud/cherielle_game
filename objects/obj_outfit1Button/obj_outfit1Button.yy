@@ -30,8 +30,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Sprite40",
-    "path":"sprites/Sprite40/Sprite40.yy",
+    "name":"sprWalkingB1",
+    "path":"sprites/sprWalkingB1/sprWalkingB1.yy",
   },
   "spriteMaskId":null,
   "visible":true,

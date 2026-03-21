@@ -1,1 +1,0 @@
-floor_y = 280; // set whatever y looks right for that spot

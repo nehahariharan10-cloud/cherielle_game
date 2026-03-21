@@ -2,24 +2,24 @@
   "$GMSprite":"v2",
   "%Name":"sprWalkingA2",
   "bboxMode":0,
-  "bbox_bottom":0,
+  "bbox_bottom":123,
   "bbox_left":0,
-  "bbox_right":0,
-  "bbox_top":0,
+  "bbox_right":41,
+  "bbox_top":4,
   "collisionKind":1,
   "collisionTolerance":0,
   "DynamicTexturePage":false,
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"f502389b-5af7-4007-ab2e-a5db55299a73","name":"f502389b-5af7-4007-ab2e-a5db55299a73","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"442f0028-e76a-47d2-9b0d-b747f056c0b4","name":"442f0028-e76a-47d2-9b0d-b747f056c0b4","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
-  "height":64,
+  "height":128,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"289e93d4-e8f0-4b8d-806b-460ee9dc4a17","blendMode":0,"displayName":"default","isLocked":false,"name":"289e93d4-e8f0-4b8d-806b-460ee9dc4a17","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"249e9aa5-0b38-4d33-ba6b-117d62877b03","blendMode":0,"displayName":"default","isLocked":false,"name":"249e9aa5-0b38-4d33-ba6b-117d62877b03","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"sprWalkingA2",
   "nineSlice":null,
@@ -69,8 +69,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"f502389b-5af7-4007-ab2e-a5db55299a73","path":"sprites/sprWalkingA2/sprWalkingA2.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"9ed49054-84eb-4fe3-88f5-cc659b703354","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"442f0028-e76a-47d2-9b0d-b747f056c0b4","path":"sprites/sprWalkingA2/sprWalkingA2.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"72d8e3e5-9c6b-4ece-a074-412e9d082865","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,
@@ -86,5 +86,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":64,
+  "width":42,
 }

@@ -30,8 +30,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"sprMapButton",
-    "path":"sprites/sprMapButton/sprMapButton.yy",
+    "name":"Sprite41",
+    "path":"sprites/Sprite41/Sprite41.yy",
   },
   "spriteMaskId":null,
   "visible":true,
